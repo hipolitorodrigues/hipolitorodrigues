@@ -56,7 +56,7 @@
 
 ## 📌 About Me
 
-**Over 25 years of experience in Information Technology (IT)**. Specialist in the **Zoho One** ecosystem, with strong expertise in **Python** development, **AI Agent architecture (LLMs and RAG)**, **Data Engineering (ETL & BI)**, and **Business Process Automation**.
+**Extensive experience in Information Technology (IT).** Specialist in the **Zoho One** ecosystem, with strong expertise in **Python development**, **AI agent architecture (LLMs and RAG)**, **Data Engineering (ETL & BI)**, **Business Process Automation**, and **REST API development and integration using PHP, Deluge and Postman**.
 
 Focused on building tailored automated solutions to streamline operational workflows, integrate complex systems, and empower data-driven strategic decision-making.
 

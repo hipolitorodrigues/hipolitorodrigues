@@ -56,7 +56,7 @@
 
 ## 📌 Sobre Mim
 
-**Mais de 25 anos de experiência nas Tecnologias de Informação (TI)**. Especialista no ecossistema **Zoho One**, com forte domínio no desenvolvimento em **Python**, arquitetura de **Agentes de Inteligência Artificial (LLMs e RAG)**, **Engenharia de Dados (ETL & BI)** e **Automação de Processos de Negócio**.
+**Ampla experiência em Tecnologia da Informação (TI).** Especialista no ecossistema **Zoho One**, com sólida experiência em **desenvolvimento Python**, **arquitetura de agentes de IA (LLMs e RAG)**, **Engenharia de Dados (ETL e BI)**, **Automação de Processos de Negócios** e **desenvolvimento e integração de APIs REST utilizando PHP, Deluge e Postman**.
 
 Foco na criação de soluções automatizadas sob medida para otimizar fluxos operacionais, integrar sistemas complexos e apoiar a tomada de decisões estratégicas com base em dados.
 
