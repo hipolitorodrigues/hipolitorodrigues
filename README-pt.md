@@ -1,7 +1,7 @@
 <div align="center">
   
 # Hipolito Rodrigues 👋
-### **Data Analyst | Especialista no Ecossistema Zoho One |  Automação & IA**
+### **Automação, IA & APIs em Go | Analista de Dados | Ecossistema Zoho One**
 ---
 </div>
 
