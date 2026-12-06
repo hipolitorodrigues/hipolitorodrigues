@@ -8,8 +8,8 @@
 ## 🛠️ Technologies & Tools
 
 ### 💻 Languages & Data Science
+![Golang](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
@@ -57,9 +57,9 @@
 
 ## 📌 About Me
 
-**Extensive experience in Information Technology (IT).** Specialist in the **Zoho One** ecosystem, with strong expertise in **Python development**, **AI agent architecture (LLMs and RAG)**, **Data Engineering (ETL & BI)**, **Business Process Automation**, and **REST API development and integration using Go, PHP, Deluge and Postman**.
+**Extensive experience in Information Technology (IT).** Specialist in the **Zoho One** ecosystem, with strong expertise in **Python development**, **AI agent architecture (LLMs and RAG)**, **Data Engineering (ETL & BI)**, **Business Process Automation**, and **REST API development and integration using Golang, PHP, SQL, Deluge, and more**.
 
-Focused on building tailored automated solutions to streamline operational workflows, integrate complex systems, and empower data-driven strategic decision-making.
+Currently focused on building **Go** APIs and tailored automated solutions to streamline operational workflows, integrate complex systems, and support data-driven strategic decision-making.
 
 ---
 
