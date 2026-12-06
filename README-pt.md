@@ -9,6 +9,7 @@
 
 ### 💻 Linguagens & Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
@@ -56,7 +57,7 @@
 
 ## 📌 Sobre Mim
 
-**Ampla experiência em Tecnologia da Informação (TI).** Especialista no ecossistema **Zoho One**, com sólida experiência em **desenvolvimento Python**, **arquitetura de agentes de IA (LLMs e RAG)**, **Engenharia de Dados (ETL e BI)**, **Automação de Processos de Negócios** e **desenvolvimento e integração de APIs REST utilizando PHP, Deluge e Postman**.
+**Ampla experiência em Tecnologia da Informação (TI).** Especialista no ecossistema **Zoho One**, com sólida experiência em **desenvolvimento Python**, **arquitetura de agentes de IA (LLMs e RAG)**, **Engenharia de Dados (ETL e BI)**, **Automação de Processos de Negócios** e **desenvolvimento e integração de APIs REST utilizando Go, PHP, Deluge e Postman**.
 
 Foco na criação de soluções automatizadas sob medida para otimizar fluxos operacionais, integrar sistemas complexos e apoiar a tomada de decisões estratégicas com base em dados.
 
@@ -66,6 +67,7 @@ Foco na criação de soluções automatizadas sob medida para otimizar fluxos op
 
 - 🤖 **Engenharia de IA & Agentes Autônomos**: Desenvolvimento de agentes de IA especialistas (internos/privados e externos) com arquiteturas **RAG (Retrieval-Augmented Generation)**, **Vector Databases**, **LangChain**, **LangGraph**, e integração com LLMs de ponta (**Claude, Gemini, OpenAI / ChatGPT**), construindo interfaces dedicadas (UI ou CLI).
 - 🐍 **Automação & Data Analytics com Python**: Scripts avançados para ETL, web scraping, manipulação e limpeza de dados (**Pandas**, **NumPy**), análise preditiva / machine learning e visualização de dados interativa (**Matplotlib**, **Seaborn**, **Plotly**).
+- 🐹 **Go / APIs Backend**: Desenvolvimento de APIs REST com **Go**, SQLite, OpenAPI/Swagger, autenticação por API-key e deploy em nuvem (ex.: Render) — demo: [Golang_d1_API_08](https://github.com/hipolitorodrigues/Golang_d1_API_08).
 - 🔷 **Ecossistema Zoho & Deluge**: Desenvolvimento de aplicações corporativas customizadas no **Zoho Creator**, parametrização e automação no **Zoho CRM & Books**, fluxos de dados e relatórios no **Zoho Analytics & Dataprep**, gestão de RH/KPIs no **Zoho People** e integrações globais com **Zoho Flow & Deluge** (conectando CRM/Books/FSM com SQL Server, PostgreSQL, ERPs e APIs REST).
 - 📊 **Business Intelligence & Bases de Dados**: Criação de dashboards analíticos e pipelines de dados com **Power BI** (DAX e Linguagem M), **Zoho Analytics**, **SQL Server**, **PostgreSQL** e **SQLite**.
 - ⚙️ **Infraestrutura & DevOps**: Experiência sólida em ambientes **Linux / Windows Server**, contentorização com **Docker**, virtualização (**VMware, Hyper-V**) e modelagem de processos (**BPMN, SCRUM / Agile**).
