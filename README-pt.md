@@ -1,6 +1,7 @@
 <div align="center">
   
 # Hipolito Rodrigues 👋
+https://www.linkedin.com/in/hipolito-rodrigues-3041bb260/
 ### **Automação, IA & APIs em Go | Analista de Dados | Ecossistema Zoho One**
 ---
 </div>
