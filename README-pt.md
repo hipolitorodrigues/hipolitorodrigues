@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:00a2c6&height=155&section=header&text=Hipolito%20Rodrigues&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Engenharia%20de%20IA%20%E2%80%A2%20APIs%20em%20Go%20%E2%80%A2%20Python%20%26%20Dados%20%E2%80%A2%20Zoho%20One&descAlignY=68&descSize=16" alt="Banner Hipolito Rodrigues" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:00a2c6&height=155&section=header&text=Hipolito%20Rodrigues&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Engenharia%20de%20IA%20%7C%20APIs%20em%20Go%20%7C%20Python%20e%20Dados%20%7C%20Zoho%20One&descAlignY=68&descSize=16" alt="Banner Hipolito Rodrigues" width="100%" />
 
 <br/>
 
