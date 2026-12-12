@@ -47,7 +47,7 @@
 
 ```mermaid
 flowchart LR
-    A["ERP PHC & SQL<br/>SQL Server · PostgreSQL · SQLite"] --> B["APIs REST em Go<br/>OpenAPI · Auth API-Key"]
+    A["ERP PHC & SQL<br/>SQL Server · PostgreSQL · SQLite, etc."] --> B["APIs REST em Go<br/>OpenAPI · Auth API-Key"]
     B --> C["Ecossistema Zoho One<br/>CRM · Books · Creator · Flow"]
     B --> D["Python ETL & BI<br/>Pandas · Power BI · Zoho Analytics"]
     C --> E["Agentes de IA Privados<br/>RAG · LangChain · LangGraph"]
